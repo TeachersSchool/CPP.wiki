@@ -20,11 +20,18 @@ Ivanova_Summer_Teacher_School
 1. В открывшемся окне нажимаем **Файл (File) -> Создать (New) -> Проект (Project)**
 ![Menu File] (https://github.com/TeachersSchool/CPP/blob/master/Pics/create_project_1.jpg)
 
-1. В диалоговом окне New Project выбираем: Шаблоны(Templates) -> Visual C++ -> Пустой проект (Empty Project)
+1. В диалоговом окне New Project выбираем: **Шаблоны(Templates) -> Visual C++ -> Пустой проект (Empty Project)**
 1. Задаем имя проекта, имя решения и расположение (выбрать папку, которая была создана на предыдущем этапе). 
 1. Нажимаем ОК.
-
 ![New Project window] (https://github.com/TeachersSchool/CPP/blob/master/Pics/create_project_2.jpg)
+
+## Где писать код?
+
+1. В обозревателе решений (Solution explorer) нажимаем правой кнопкой мыши на папку Файлы исходного кода (Source Files). Затем в появившемся меню выбираем Добавить (Add) -> Создать элемент (New Item).
+![Add new item context menu] (https://github.com/TeachersSchool/CPP/blob/master/Pics/create_project_3.jpg)
+
+1. Выбираем Файл С++ (File C++), задаем его имя и нажимаем на кнопку Добавить (Add).
+![Add new item dialog window] (https://github.com/TeachersSchool/CPP/blob/master/Pics/create_project_3.jpg)
 ***
 
 Помощь по созданию приложения в Visual Studio 2010 [презентация](https://docs.google.com/presentation/d/1rOfIyegRSJiONsTpbFbr7zErOopIT-09wy7LnooHj6c/edit#slide=id.p)
