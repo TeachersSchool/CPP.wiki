@@ -15,7 +15,16 @@ Ivanova_Summer_Teacher_School
 
 ## Создание проекта
 
+1. Из меню “Пуск” запускаем программу Microsoft Visual Studio 2013
 
+1. В открывшемся окне нажимаем **Файл (File) -> Создать (New) -> Проект (Project)**
+![Menu File] (https://github.com/TeachersSchool/CPP/blob/master/Pics/create_project_1.jpg)
+
+1. В диалоговом окне New Project выбираем: Шаблоны(Templates) -> Visual C++ -> Пустой проект (Empty Project)
+1. Задаем имя проекта, имя решения и расположение (выбрать папку, которая была создана на предыдущем этапе). 
+1. Нажимаем ОК.
+
+![New Project window] (https://github.com/TeachersSchool/CPP/blob/master/Pics/create_project_2.jpg)
 ***
 
 Помощь по созданию приложения в Visual Studio 2010 [презентация](https://docs.google.com/presentation/d/1rOfIyegRSJiONsTpbFbr7zErOopIT-09wy7LnooHj6c/edit#slide=id.p)
